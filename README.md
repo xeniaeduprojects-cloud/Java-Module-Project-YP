@@ -1,1 +1,1 @@
-# Пустой репозиторий для работы с Java кодом в Android Studio
+# Homework 1: console app to find the automobile race winner
